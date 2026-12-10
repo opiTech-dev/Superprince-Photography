@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Superprince Photograhy Services</title>
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <header class="header"><a href="#home" class="logo"> SUPERPRINCE <span>PHOTOGRAPHY SERVICES</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false"><i
+                class="fas fa-bars"></i></button>
+        <nav class="navbar" id="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a href="#contact" class="nav-btn">Book Now</a>
+    </header>
+
+    <!--Hero Section-->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-subtitle"> PROFESSIONAL PHOTOGRAPHY & VIDEOGRAPHY</p>
+            <h1> Capturing Moments. <span> Creating Memories</span></h1>
+            <p class="hero-description"> We turn your special moments into timeless stories through creative photography
+                and cinematic videography. </p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn primary-btn">Explore Our Work</a>
+                <a href="#contact" class="btn secondary-btn"> Book a Session</a>
+            </div>
+            <div class="hero-overlay"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <div class="about-image"> <img src="images/about.png" alt="Superprince Photography creative team"></div>
+        <div class="about-content">
+            <p class="section-subtitle">ABOUT OUR STUDIO</p>
+            <h2> We Capture Moments, <span>We Create Memories.</span></h2>
+            <p class="about-description">Superprince Photography Services is a creative photography and videography
+                studio dedicated
+                to capturing life's most beautiful moments through stunning images and cinematic videos. </p>
+
+            <p class="about-description"> Our team specializes in wedding photography, portraits, event coverage,
+                fashion and commercial
+                photography. We combine creativity, professionalism and attention to detail to deliver outstanding
+                visual experiences.</p>
+
+            <p class="about-description"> We believe every moment tells a story, and our mission is to preserve those
+                stories through beautiful, timeless and memorable visuals.</p>
+
+            <a href="#contact" class="about-btn"> Let's Work Together </a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="services-heading">
+            <p class="section-subtitle">WHAT WE OFFER</p>
+            <h2>Our Creative <span>Services</span></h2>
+            <p> From unforgettable celebrations to creative visual projects, we bring your moments and ideas to life.
+            </p>
+        </div>
+
+        <div class="services-container">
+            <!-- Wedding Photography -->
+            <div class="service-card">
+                <img src="images/wedding.png" alt="Wedding Photography">
+                <div class="service-info">
+                    <h3>Wedding Photography</h3>
+                    <p> Capturing the love, emotions and beautiful moments of your special day.</p>
+                    <a href="#contact">Explore Service →</a>
+                </div>
+            </div>
+
+            <!-- Portrait Photography -->
+            <div class="service-card">
+                <img src="images/portrait.jpg" alt="Portrait Photography">
+                <div class="service-info">
+                    <h3>Portrait Photography</h3>
+                    <p> Beautiful and creative portraits that express personality and individuality.</p>
+                    <a href="#contact">Explore Service →</a>
+                </div>
+            </div>
+
+            <!-- Event Photography -->
+            <div class="service-card">
+                <img src="images/event.png" alt="Event Photography">
+                <div class="service-info">
+                    <h3>Event Photography</h3>
+                    <p> Preserving memorable moments from birthdays, celebrations and corporate events.</p>
+                    <a href="#contact">Explore Service →</a>
+                </div>
+            </div>
+
+            <!-- Fashion Photography -->
+            <div class="service-card">
+                <img src="images/fashion.png" alt="Fashion Photography">
+                <div class="service-info">
+                    <h3>Fashion Photography</h3>
+                    <p> Stylish and artistic photography for models, designers and fashion brands.</p>
+                    <a href="#contact">Explore Service →</a>
+                </div>
+            </div>
+
+            <!-- Commercial Photography -->
+            <div class="service-card">
+                <img src="images/commercial.png" alt="Commercial Photography">
+                <div class="service-info">
+                    <h3>Commercial Photography</h3>
+                    <p> Professional images that showcase products, businesses and brands.</p>
+                    <a href="#contact">Explore Service →</a>
+                </div>
+            </div>
+
+            <!-- Videography -->
+            <div class="service-card">
+                <img src="images/photography.png" alt="Professional Videography">
+                <div class="service-info">
+                    <h3>Videography</h3>
+                    <p> Cinematic video production that tells stories and preserves special memories. </p>
+                    <a href="#contact">Explore Service →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="portfolio-heading">
+            <p class="section-subtitle">OUR SELECTED WORK</p>
+            <h2>Our Creative <span>Portfolio</span></h2>
+            <p> Explore our collection of beautiful photographs and creative projects captured with passion and
+                attention to detail.</p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="portfolio-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="weddings">Weddings</button>
+            <button class="filter-btn" data-filter="portraits">Portraits</button>
+            <button class="filter-btn" data-filter="events">Events</button>
+            <button class="filter-btn" data-filter="fashion">Fashion</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="commercial">Commercial</button>
+        </div>
+
+        <!-- Portfolio Gallery -->
+        <div class="portfolio-gallery">
+            <!-- Weddings -->
+            <div class="portfolio-item" data-category="weddings">
+                <img src="images/wedding-1.jpg" alt="Wedding photography">
+                <div class="portfolio-overlay">
+                    <h3>Wedding Moments</h3>
+                    <p>Weddings</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-category="weddings">
+                <img src="images/wedding-2.jpg" alt="Wedding couple">
+                <div class="portfolio-overlay">
+                    <h3>Beautiful Union</h3>
+                    <p>Weddings</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-category="weddings">
+                <img src="images/wedding-3.jpg" alt="Wedding celebration">
+                <div class="portfolio-overlay">
+                    <h3>Special Celebration</h3>
+                    <p>Weddings</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-category="weddings">
+                <img src="images/wedding-4.jpg" alt="Wedding ceremony">
+                <div class="portfolio-overlay">
+                    <h3>Forever Memories</h3>
+                    <p>Weddings</p>
+                </div>
+            </div>
+
+            <!-- Portraits: 4 Images -->
+            <div class="portfolio-item" data-category="portraits">
+                <img src="images/portrait-1.jpg" alt="Professional portrait">
+                <div class="portfolio-overlay">
+                    <h3>Classic Portrait</h3>
+                    <p>Portraits</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-category="portraits">
+                <img src="images/portrait-2.jpg" alt="Studio portrait">
+                <div class="portfolio-overlay">
+                    <h3>Studio Beauty</h3>
+                    <p>Portraits</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-category="portraits">
+                <img src="images/portrait-3.jpg" alt="Creative portrait">
+                <div class="portfolio-overlay">
+                    <h3>Creative Expression</h3>
+                    <p>Portraits</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-category="portraits">
+                <img src="images/portrait-4.jpg" alt="Outdoor portrait">
+                <div class="portfolio-overlay">
+                    <h3>Natural Beauty</h3>
+                    <p>Portraits</p>
+                </div>
+            </div>
+
+            <!-- Events: 3 Images -->
+            <div class="portfolio-item" data-category="events">
+                <img src="images/event-1.jpg" alt="Event photography">
+                <div class="portfolio-overlay">
+                    <h3>Special Events</h3>
+                    <p>Events</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-category="events">
+                <img src="images/event-2.jpg" alt="Birthday celebration">
+                <div class="portfolio-overlay">
+                    <h3>Celebration Moments</h3>
+                    <p>Events</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-category="events">
+                <img src="images/event-3.jpg" alt="Corporate event">
+                <div class="portfolio-overlay">
+                    <h3>Corporate Gathering</h3>
+                    <p>Events</p>
+                </div>
+            </div>
+
+            <!-- Fashion: 3 Images -->
+            <div class="portfolio-item" data-category="fashion">
+                <img src="images/fashion-1.jpg" alt="Fashion photography">
+                <div class="portfolio-overlay">
+                    <h3>Fashion Style</h3>
+                    <p>Fashion</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-category="fashion">
+                <img src="images/fashion-2.jpg" alt="Fashion model">
+                <div class="portfolio-overlay">
+                    <h3>Modern Fashion</h3>
+                    <p>Fashion</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-category="fashion">
+                <img src="images/fashion-3.jpg" alt="Fashion editorial">
+                <div class="portfolio-overlay">
+                    <h3>Editorial Collection</h3>
+                    <p>Fashion</p>
+                </div>
+            </div>
+
+            <!-- Nature: 3 Images -->
+            <div class="portfolio-item" data-category="nature">
+                <img src="images/nature-1.jpg" alt="Nature landscape">
+                <div class="portfolio-overlay">
+                    <h3>Natural Wonders</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-category="nature">
+                <img src="images/nature-2.jpg" alt="Beautiful scenery">
+                <div class="portfolio-overlay">
+                    <h3>Peaceful Scenery</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-category="nature">
+                <img src="images/nature-3.jpg" alt="Nature photography">
+                <div class="portfolio-overlay">
+                    <h3>Nature's Beauty</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+
+            <!-- Commercial: 3 Images -->
+            <div class="portfolio-item" data-category="commercial">
+                <img src="images/commercial-1.jpg" alt="Commercial product photography">
+                <div class="portfolio-overlay">
+                    <h3>Product Photography</h3>
+                    <p>Commercial</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-category="commercial">
+                <img src="images/commercial-2.jpg" alt="Business photography">
+                <div class="portfolio-overlay">
+                    <h3>Business Branding</h3>
+                    <p>Commercial</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-category="commercial">
+                <img src="images/commercial-3.jpg" alt="Commercial brand photography">
+                <div class="portfolio-overlay">
+                    <h3>Brand Campaign</h3>
+                    <p>Commercial</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev">&#10094;</button>
+        <img src="" alt="Enlarged portfolio photograph" id="lightboxImage">
+        <button class="lightbox-next" id="lightboxNext">&#10095;</button>
+    </div>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="pricing-heading">
+            <p class="section-subtitle">OUR PRICING PLANS</p>
+            <h2>Choose Your <span>Perfect Package</span></h2>
+            <p> We offer flexible photography and videography packages designed to suit different needs and budgets.</p>
+        </div>
+
+        <div class="pricing-container">
+            <!-- Basic Package -->
+            <div class="pricing-card">
+                <h3>Basic Package</h3>
+                <p class="package-description"> Perfect for small occasions and personal memories.</p>
+                <h2>₦50,000</h2>
+                <p class="price-label">Starting price</p>
+                <ul>
+                    <li>1 Hour Photography Session</li>
+                    <li>10 Edited Photographs</li>
+                    <li>Professional Photo Editing</li>
+                    <li>Digital Image Delivery</li>
+                </ul>
+                <a href="#contact" class="pricing-btn">Book This Package</a>
+            </div>
+
+            <!-- Standard Package -->
+            <div class="pricing-card featured">
+                <span class="popular-label">MOST POPULAR</span>
+                <h3>Standard Package</h3>
+                <p class="package-description"> Ideal for birthdays, portraits and special events.</p>
+                <h2>₦100,000</h2>
+                <p class="price-label">Starting price</p>
+
+                <ul>
+                    <li>3 Hours Photography Session</li>
+                    <li>25 Edited Photographs</li>
+                    <li>Professional Photo Editing</li>
+                    <li>Event Coverage</li>
+                    <li>Digital Image Delivery</li>
+                </ul>
+                <a href="#contact" class="pricing-btn">Book This Package</a>
+            </div>
+
+            <!-- Premium Package -->
+            <div class="pricing-card">
+                <h3>Premium Package</h3>
+                <p class="package-description"> A complete experience for weddings and major events. </p>
+                <h2>₦200,000</h2>
+                <p class="price-label">Starting price</p>
+
+                <ul>
+                    <li>Full-Day Photography Coverage</li>
+                    <li>50 Edited Photographs</li>
+                    <li>Professional Photo Editing</li>
+                    <li>Photography and Videography</li>
+                    <li>Highlight Video</li>
+                    <li>Digital Image Delivery</li>
+                </ul>
+                <a href="#contact" class="pricing-btn">Book This Package</a>
+            </div>
+        </div>
+
+        <p class="pricing-note"> Need something different? Contact us for a custom package.</p>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials" id="testimonials">
+        <div class="testimonials-heading">
+            <p class="section-subtitle">CLIENT FEEDBACK</p>
+            <h2>What Our <span>Clients Say</span></h2>
+            <p>We take pride in creating memorable experiences. Here's what some of our clients have to say about our
+                services.</p>
+        </div>
+
+        <div class="testimonials-container">
+
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+
+                <p class="testimonial-text"> The team did an amazing job capturing our wedding day. Every picture was
+                    beautiful, and the attention to detail was impressive. I highly recommend their services!</p>
+                <div class="client-info">
+                    <img src="images/client-1.jpg" alt="Wedding client">
+                    <div>
+                        <h3>Bakpo Vera</h3>
+                        <p>Wedding Client</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testimonial-card">
+                <i class="fas fa-quote-left quote-icon"></i>
+
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+
+                <p class="testimonial-text"> I had an excellent portrait session with Superprince Photography Services.
+                    The photographers were professional, friendly and creative. I absolutely love my pictures! </p>
+
+                <div class="client-info">
+                    <img src="images/client-2.jpg" alt="Portrait client">
+                    <div>
+                        <h3>Gbara Anthony</h3>
+                        <p>Portrait Client</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonial-card">
+                <i class="fas fa-quote-left quote-icon"></i>
+
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+
+                <p class="testimonial-text">Their event coverage was outstanding. They captured all the important
+                    moments without missing a detail. The final pictures and videos were worth every penny.</p>
+                <div class="client-info">
+                    <img src="images/client-3.jpg" alt="Event client">
+                    <div>
+                        <h3>Special Olumene</h3>
+                        <p>Event Client</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+
+        <div class="contact-heading">
+            <p class="section-subtitle">GET IN TOUCH</p>
+            <h2>Contact <span>Us</span></h2>
+            <p>Ready to capture your special moments? Get in touch with us to discuss your photography and videography
+                needs.</p>
+        </div>
+
+        <div class="contact-container">
+
+            <!-- CONTACT INFORMATION -->
+            <div class="contact-info">
+                <h3>Let's Talk About Your Project</h3>
+                <p class="contact-description"> We would love to hear from you. Contact us through any of the channels
+                    below.</p>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <h4>Phone Number</h4>
+                        <p>+234 9112081303</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h4>Email Address</h4>
+                        <p>olumeneprince@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h4>Our Location</h4>
+                        <p>Port Harcourt, Rivers State, Nigeria</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"> <i class="fas fa-clock"></i></div>
+                    <div>
+                        <h4>Working Hours</h4>
+                        <p>Monday - Saturday</p>
+                        <p>9:00 AM - 7:00 PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BOOKING FORM -->
+            <div class="booking-form">
+                <h3>Book a Session</h3>
+                <p>Fill out the form below and tell us about your photography needs.</p>
+
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Select a Service</label>
+                        <select id="service" required>
+                            <option value="">Choose a service</option>
+                            <option value="Wedding Photography">Wedding Photography</option>
+                            <option value="Portrait Photography">Portrait Photography</option>
+                            <option value="Event Photography">Event Photography</option>
+                            <option value="Fashion Photography">Fashion Photography</option>
+                            <option value="Commercial Photography">Commercial Photography</option>
+                            <option value="Videography">Videography</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eventDate">Event Date</label>
+                        <input type="date" id="eventDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Message</label>
+                        <textarea id="message" rows="5" placeholder="Tell us more about your booking..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="booking-btn">
+                        Send Booking Enquiry
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Brand -->
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo"> <img src="images/logo.png" alt="Superprince Photography Services Logo"></a>
+                <p> Capturing life's beautiful moments through creative photography and cinematic videography. Every picture tells a story. </p>
+
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"> <i class="fab fa-facebook-f"></i> </a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <!-- Quick Links -->
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div class="footer-column">
+                <h3>Our Services</h3>
+
+                <ul>
+                    <li><a href="#services">Wedding Photography</a></li>
+                    <li><a href="#services">Portrait Photography</a></li>
+                    <li><a href="#services">Event Photography</a></li>
+                    <li><a href="#services">Fashion Photography</a></li>
+                    <li><a href="#services">Commercial Photography</a></li>
+                    <li><a href="#services">Videography</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-column footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-phone"></i> +234 9112081303</p>
+                <p><i class="fas fa-envelope"></i> olumeneprince@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Port Harcourt, Rivers State, Nigeria</p>
+                <p><i class="fas fa-calendar-alt"></i> Monday - Saturday</p>
+                <p><i class="fas fa-clock"></i> 9:00 AM - 6:00 PM</p>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <p> &copy; 2026 Superprince Photography Services. All Rights Reserved. </p>
+            <p>Capture. Create. Cherish.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
