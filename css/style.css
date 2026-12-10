@@ -10,6 +10,10 @@ html {
     scroll-padding-top: 30px;
 }
 
+section{
+    scroll-margin-top: 90px;
+}
+
 body {
     font-family: Arial, sans-serif;
     background-color: #111111;
@@ -32,6 +36,9 @@ a {
 
 /* HEADER AND NAVIGATION */
 .header {
+    position: fixed;
+    top: 0;
+    left: 0;
     width: 100%;
     padding: 25px 8%;
     display: flex;
@@ -40,7 +47,7 @@ a {
     gap: 25px;
     background-color: #111111;
     position: relative;
-    z-index: 100;
+    z-index: 1000;
 }
 
 .logo {
@@ -1045,6 +1052,9 @@ a {
 
     /* Header */
     .header {
+        position: fixed;
+        top: 0;
+        left: 0;
         padding: 22px 5%;
         gap: 15px;
     }
@@ -1135,6 +1145,9 @@ a {
 
     /* Header and Hamburger */
     .header {
+        position: fixed;
+        top: 0;
+        left:0;
         padding: 20px 5%;
         flex-wrap: wrap;
         gap: 15px;
@@ -1333,6 +1346,9 @@ a {
 
     /* Header */
     .header {
+        position: fixed;
+        top: 0;
+        left:0;
         padding: 18px 5%;
     }
 
